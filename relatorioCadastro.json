@@ -1,0 +1,38 @@
+[
+  {
+    "teste": "Cadastro válido",
+    "status": "pass",
+    "mensagem": "Cadastro realizado com sucesso!",
+    "screenshot": "C:\\xampp\\htdocs\\Cibely\\Teste de Software\\assets\\screenshots\\screenshot_Cadastro_vlido.png"
+  },
+  {
+    "teste": "Cadastro repetido",
+    "status": "fail",
+    "mensagem": "Falha no cadastro detectada!",
+    "screenshot": "C:\\xampp\\htdocs\\Cibely\\Teste de Software\\assets\\screenshots\\screenshot_Cadastro_repetido.png"
+  },
+  {
+    "teste": "Campo username vazio",
+    "status": "indefinido",
+    "mensagem": "Mensagem não reconhecida — verifique saída da página.",
+    "screenshot": "C:\\xampp\\htdocs\\Cibely\\Teste de Software\\assets\\screenshots\\screenshot_Campo_username_vazio.png"
+  },
+  {
+    "teste": "Campo email vazio",
+    "status": "indefinido",
+    "mensagem": "Mensagem não reconhecida — verifique saída da página.",
+    "screenshot": "C:\\xampp\\htdocs\\Cibely\\Teste de Software\\assets\\screenshots\\screenshot_Campo_email_vazio.png"
+  },
+  {
+    "teste": "Campo senha vazio",
+    "status": "indefinido",
+    "mensagem": "Mensagem não reconhecida — verifique saída da página.",
+    "screenshot": "C:\\xampp\\htdocs\\Cibely\\Teste de Software\\assets\\screenshots\\screenshot_Campo_senha_vazio.png"
+  },
+  {
+    "teste": "Tentativa de XSS",
+    "status": "pass",
+    "mensagem": "Cadastro realizado com sucesso!",
+    "screenshot": "C:\\xampp\\htdocs\\Cibely\\Teste de Software\\assets\\screenshots\\screenshot_Tentativa_de_XSS.png"
+  }
+]
